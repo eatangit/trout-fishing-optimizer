@@ -1,0 +1,9 @@
+.env
+data/raw/
+data/processed/
+data/scored/
+__pycache__/
+*.pyc
+.DS_Store
+lambda_package/
+lambda_deploy.zip
